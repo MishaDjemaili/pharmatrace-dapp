@@ -1,0 +1,5 @@
+export const CONTRACT_ADDRESS =
+  process.env.NEXT_PUBLIC_CONTRACT_ADDRESS ||
+  "0x3AFf6f7496C995757f6bA130F59a1d3A6a781510";
+
+export const CHAIN_ID = Number(process.env.NEXT_PUBLIC_CHAIN_ID || "11155111");
